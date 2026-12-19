@@ -1,0 +1,15 @@
+#pragma once
+
+#include <cstdint>
+
+namespace AppConfig
+{
+    // Core affinity
+    constexpr uint32_t CORE_0 = 0b01;
+    constexpr uint32_t CORE_1 = 0b10;
+    constexpr uint32_t ANY_CORE = 0b11;
+
+    // Task configuration
+    constexpr uint32_t STACK_SIZE = 1024;
+    constexpr uint32_t DEFAULT_PRIORITY = 2;
+}
