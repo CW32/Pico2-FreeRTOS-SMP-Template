@@ -62,7 +62,7 @@ include("${FREERTOS_PORT_PATH}/FreeRTOS_Kernel_import.cmake")
 # --------------------------------------------------
 
 # Set the project name here under Project_Name
-project(BSI_OBC C CXX ASM)
+project(<Project_Name> C CXX ASM)
 
 pico_sdk_init()
 
