@@ -4,6 +4,9 @@ A template repo for running FreeRTOS on a Pico2 with SMP
 ## Getting Started
 Pre requisits: Raspberry Pi Pico Project extension
 
+> [!NOTE] 
+> The following steps are the for manual installiation. For automatic installiation, please use the build.py file. `build.py --help`
+
 #### 1. Clone the repository
 To clone this repo and get started, run:
 ```
@@ -23,6 +26,9 @@ git remote add origin https://github.com/YourUsername/<YourProjectName>.git
 ```
 
 #### 3. Finishing Up
+If the Raspberry Pi Pico Project extension does not load the `Project` dropdown,
+
+
 Open the command pallete (`ctrl+shift+p`) and run
 ```
 CMake: Delete Cache and Reconfigure
