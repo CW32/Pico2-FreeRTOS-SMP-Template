@@ -39,8 +39,8 @@ then go to the Raspberry Pi Pico Project extension and run `Import Project` to a
 <hr>
 <br><br><br>
 
-<h1 style="border-bottom: none; text-align: center;">EagleSat BSI C/C++ Style Guide</h1>
-<h2 style="border-bottom: none; text-align: center;">Charles Waldron</h2>
+<h1 style="border-bottom: none; text-align: center;" align="center">EagleSat BSI C/C++ Style Guide</h1>
+<h2 style="border-bottom: none; text-align: center;" align="center">Charles Waldron</h2>
 
 <p align="center">
 <img src="./graphics/EagleSat_Logo.svg" alt="EagleSat Logo" width="50%" height="50%" style="display: block; margin-left: auto; margin-right: auto;"> </p>
