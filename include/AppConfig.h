@@ -1,3 +1,12 @@
+/**
+* @file AppConfig.h
+* @brief Common variables and settings for the project
+* @author Charles Waldron (waldroc1@my.erau.edu)
+* @date 12/20/2026
+* @version 1.0.0
+*/
+
+
 #pragma once
 
 #include <cstdint>
