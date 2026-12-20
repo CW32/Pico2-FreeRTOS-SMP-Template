@@ -16,3 +16,5 @@ To make this into a new repo, run:
 git remote rename origin template
 git remote add origin https://github.com/YourUsername/<YourProjectName>.git
 ```
+
+If there is an error with ninja on the first build, open the command pallete (`ctrl+shift+p`) and run `CMake: Delete Cache and Reconfigure`, then select the pico option for compiler.
