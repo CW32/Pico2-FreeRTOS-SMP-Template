@@ -11,6 +11,9 @@
 
 #include <cstdint>
 
+/**
+ * @brief Common settings for the project
+ */
 namespace AppConfig
 {
     // Core affinity

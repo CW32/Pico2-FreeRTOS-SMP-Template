@@ -2,6 +2,7 @@
 Name: Charles Waldron
 
 Desc: Pull the Pico FreeRTOS SMP Template and create it with a project name
+I put this together rather quickly so feel free to expand the build scripts.
 """
 
 import argparse

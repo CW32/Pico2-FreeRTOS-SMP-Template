@@ -43,3 +43,9 @@ Desktop.ini
 
 # VS Code local workspace files
 *.code-workspace
+
+# Doxygen html and latex
+html
+latex
+./html/*.*
+./latex/*.*

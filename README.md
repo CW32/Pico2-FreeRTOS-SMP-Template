@@ -1,5 +1,14 @@
+<!--
+Name: Charles Waldron
+Date: 12/22/2026
+Desc: README documentation for BSI Pico 2 template repository
+-->
+
 # Pico2-FreeRTOS-SMP-Template
 A template repo for running FreeRTOS on a Pico2 with SMP
+
+The full Github repository can be found here <br>
+<img src="./graphics/qrcode_github.com.png" alt="Link to https://github.com/CW32/Pico2-FreeRTOS-SMP-Template" height="25%" width="25%">
 
 ## Getting Started
 Pre requisits: Raspberry Pi Pico Project extension
@@ -25,11 +34,11 @@ git remote rename origin template
 git remote add origin https://github.com/YourUsername/<YourProjectName>.git
 ```
 
-#### 3. Finishing Up
-If the Raspberry Pi Pico Project extension does not load the `Project` dropdown,
+#### 3. Uploading to Pi Pico 2
+In order to upload the code to the MCU for the first time, you must hold down the `BOOTSEL` button while plugging the Pico into the computer. On subsequent uploads when code is still running, it should be able to be flashed via the `Run Project (USB)` option in the Pico extension without unplugging.  
 
-
-Open the command pallete (`ctrl+shift+p`) and run
+#### 4. Finishing Up
+If the Raspberry Pi Pico Project extension does not load the `Project` dropdown, open the command pallete (`ctrl+shift+p`) and run
 ```
 CMake: Delete Cache and Reconfigure
 ```
@@ -210,4 +219,4 @@ https://docs.kernel.org/process/coding-style.html
 
 Please send any errors, corrections, or desired additions to waldroc1@my.erau.edu
 <hr>
-<p style="text-align: right">ERAU Prescott EagleSat<br>Charles Waldron 2026</p>
+<p style="text-align: right" align="right">ERAU Prescott EagleSat<br>Charles Waldron 2026</p>

@@ -57,11 +57,7 @@ endif()
 
 include("${FREERTOS_PORT_PATH}/FreeRTOS_Kernel_import.cmake")
 
-# --------------------------------------------------
-# Project Name - Change this for new projects
-# --------------------------------------------------
-
-# Set the project name here under Project_Name
+# Set the project name here. It will not compile without it
 project(<Project_Name> C CXX ASM)
 
 pico_sdk_init()
@@ -97,6 +93,8 @@ target_link_libraries(${PROJECT_NAME} PRIVATE
 # USB and UART
 # --------------------------------------------------
 
+# These are good for debugging and testing, but change 
+# then on production code. 
 pico_enable_stdio_usb(${PROJECT_NAME} 1)
 pico_enable_stdio_uart(${PROJECT_NAME} 0)
 
